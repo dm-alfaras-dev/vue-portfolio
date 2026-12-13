@@ -6,7 +6,7 @@ import "notyf/notyf.min.css";
 
 const notyf = new Notyf();
 const WEB3FORM_ACCESS_KEY = "d5770afc-3565-49ea-a740-41f304c6aabc";
-const SITE_KEY = "6LdatBouAAAAAGI8iNeICNyPDqe-cDGs7ojEwa3D";
+const SITE_KEY = "6LfbukYuAAAAAHe4wx9jpjoD2lygejB-IDsGPDL9";
 
 const first_name = ref("");
 const last_name = ref("");
