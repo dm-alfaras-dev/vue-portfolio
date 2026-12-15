@@ -1,7 +1,7 @@
 <script setup>
 import { projects } from "../data/projects";
 
-const isDisabledProject = (project) => project.id === 6;
+const isDisabledProject = (project) => [4, 5, 6].includes(project.id);
 </script>
 
 <template>

@@ -16,7 +16,7 @@ export const projects = [
       { name: "Web3Forms", icon: "bi-envelope-check" },
       { name: "Google reCAPTCHA", icon: "bi-shield-check" },
     ],
-    liveUrl: "#",
+    liveUrl: "https://vue-portfolio.dm-alfaras-dev.workers.dev/",
     repoUrl: "https://github.com/dm-alfaras-dev/vue-portfolio",
   },
   {
@@ -35,7 +35,7 @@ export const projects = [
       { name: "Bootstrap 5", icon: "bi-bootstrap" },
       { name: "Bootstrap Icons", icon: "bi-stars" },
     ],
-    liveUrl: "#",
+    liveUrl: "https://mevn-ecommerce.dm-alfaras-dev.workers.dev/",
     repoUrl: "https://github.com/dm-alfaras-dev/mevn-ecommerce",
   },
   {
@@ -54,7 +54,7 @@ export const projects = [
       { name: "Bootstrap 5", icon: "bi-bootstrap" },
       { name: "Bootstrap Icons", icon: "bi-stars" },
     ],
-    liveUrl: "#",
+    liveUrl: "https://mevn-blog.dm-alfaras-dev.workers.dev/",
     repoUrl: "https://github.com/dm-alfaras-dev/mevn-blog",
   },
   {
